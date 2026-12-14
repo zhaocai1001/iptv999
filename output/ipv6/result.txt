@@ -1,4 +1,5 @@
 📺   央视频道,#genre#
+CCTV-2,http://pull-hls-f11.douyincdn.com/media/stream-120582480369812140.m3u8?expire=1797583181&sign=21e31e7bff36f1183d49ed0048b6643d&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-2026121116394167776AAB5AEE3B592621-U1AuOM
 
 💰   央视付费频道,#genre#
 
@@ -12,4 +13,4 @@
 🪁   动画频道,#genre#
 
 🕘️更新时间,#genre#
-2026-12-14 00:02:40,https://live.gstv.com.cn/live/oxfhvoy.m3u8
+2026-12-14 14:32:50,http://pull-hls-f11.douyincdn.com/media/stream-120582480369812140.m3u8?expire=1797583181&sign=21e31e7bff36f1183d49ed0048b6643d&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-2026121116394167776AAB5AEE3B592621-U1AuOM
