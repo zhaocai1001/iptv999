@@ -1,4 +1,7 @@
 📺   央视频道,#genre#
+CCTV-2,http://pull-hls-f11.douyincdn.com/media/stream-120582480369812140.m3u8?expire=1798189628&sign=febb5201324c9e78dc569de40f835c57&major_anchor_level=common&exp_hrchy=w1&arch_hrchy=w1&t_id=037-202612181707075290ED3B0D4C8B08A409-Ja39Za
+
+💰   央视付费频道,#genre#
 
 📡   卫视频道,#genre#
 甘肃卫视,https://live.gstv.com.cn/live/oxfhvoy.m3u8
@@ -8,11 +11,9 @@
 天津卫视,https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/5f03d9f1684241f696b25a19ffc44145/main.m3u8
 西藏卫视,https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 
-💰   央视付费频道,#genre#
-
 ⛰️   山东地方,#genre#
 
 🪁   动画频道,#genre#
 
 🕘️更新时间,#genre#
-2026-12-21 04:07:53,https://live.gstv.com.cn/live/oxfhvoy.m3u8
+2026-12-21 07:27:18,http://pull-hls-f11.douyincdn.com/media/stream-120582480369812140.m3u8?expire=1798189628&sign=febb5201324c9e78dc569de40f835c57&major_anchor_level=common&exp_hrchy=w1&arch_hrchy=w1&t_id=037-202612181707075290ED3B0D4C8B08A409-Ja39Za
