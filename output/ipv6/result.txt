@@ -5,6 +5,7 @@
 📡   卫视频道,#genre#
 甘肃卫视,https://live.gstv.com.cn/live/oxfhvoy.m3u8
 河北卫视,http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8
+宁夏卫视,http://www.ikerobot.com:1234/738910535
 天津卫视,https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/5f03d9f1684241f696b25a19ffc44145/main.m3u8
 西藏卫视,https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 
@@ -13,4 +14,4 @@
 🪁   动画频道,#genre#
 
 🕘️更新时间,#genre#
-2026-12-31 04:52:51,https://live.gstv.com.cn/live/oxfhvoy.m3u8
+2026-12-31 10:34:40,https://live.gstv.com.cn/live/oxfhvoy.m3u8
